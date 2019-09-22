@@ -1,0 +1,19 @@
+In inferential statistics, the null hypothesis is a general statement or default position that there is nothing new happening, like there is no association among groups, or no relationship between two measured phenomena.
+_**@wikipedia**_
+
+A null hypothesis is a type of hypothesis used in statistics that proposes that no statistical significance exists in a set of given observations. The null hypothesis attempts to show that no variation exists between variables or that a single variable is no different than its mean.
+_**@investopedia**_
+
+**Null Hypothesis** can be considered as an assumption that the given condition is true or exists
+The given condition can be something proved statistically with data in the past. We can use Null Hypothesis either 1)to check it's relevance today or 2)to find how much the new/current observations vary compared to the already observed data points 
+
+**Example:**
+Let's discuss one practical use of Null Hypothesis (_most commonly referred in various forums_):
+Templer and Tomeo (2002) reported that the population mean score on the quantitative portion of the Graduate Record Examination (GRE) General Test for students taking the exam between 1994 and 1997 was 558 ± 139 (μ ± σ).
+
+We can now take the score for a given school and compare with the above observation to see if this hypothesis is still true i.e. we test Null Hypothesis to accept or reject the observation
+
+Now let's dig down deeper by performing the Null Hypothesis Testing
+**Testing:**
+ 
+
