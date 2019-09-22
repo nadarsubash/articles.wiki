@@ -14,6 +14,9 @@ Templer and Tomeo (2002) reported that the population mean score on the quantita
 We can now take the score for a given school and compare with the above observation to see if this hypothesis is still true i.e. we test Null Hypothesis to accept or reject the observation
 
 **Key concepts** to know to apply Null Hypothesis:
+***
+
+
 **z-score:** 
 z-score is the measure of standard deviations away from the mean of the observed/sample value
 z = (x – μ) / σ
