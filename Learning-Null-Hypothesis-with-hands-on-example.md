@@ -1,3 +1,6 @@
+**DEFINITON**
+***
+
 In inferential statistics, the null hypothesis is a general statement or default position that there is nothing new happening, like there is no association among groups, or no relationship between two measured phenomena.
 _**@wikipedia**_
 
@@ -20,13 +23,22 @@ We can now take the score for a given school and compare with the above observat
 z-score is the measure of standard deviations away from the mean of the observed/sample value
 
 z = (x – μ) / σ
+
 where μ = mean of the original findings
       σ = Standard Deviation 
       x = sample observation 
 
 If multiple samples:
+
 z = (x – μ) / (σ * √n)
+
 where n = size of the sample
+
+**Level of Significance (α)**
+In hypothesis testing, the significance level is the criterion used for rejecting the null hypothesis. In general, a significance level of 0.05 i.e. 5% is considered for Null Hypothesis. Well it is largely subjective and a more stricter value of 0.01 is also not uncommon
+If the probability is less than or equal to the significance level, then the null hypothesis is rejected and the outcome is said to be statistically significant.
+
+
 
 Now let's dig down deeper by performing the Null Hypothesis Testing
 
