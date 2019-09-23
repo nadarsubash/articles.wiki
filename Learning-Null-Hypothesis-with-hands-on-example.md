@@ -16,9 +16,9 @@ We can now take the score for a given school and compare with the above observat
 **Key concepts** to know to apply Null Hypothesis:
 ***
 
-
 **z-score:** 
 z-score is the measure of standard deviations away from the mean of the observed/sample value
+
 z = (x – μ) / σ
 where μ = mean of the original findings
       σ = Standard Deviation 
